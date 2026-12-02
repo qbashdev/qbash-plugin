@@ -4,6 +4,8 @@ Add qbash to Claude Code, Claude, ChatGPT, Codex, Cursor or any MCP client, then
 
 A Task runs on demand, on a schedule or from a webhook, with no chat open. Once it's saved, you and your team can call it from any of those clients. It uses the [accounts you connected in qbash](https://qbash.com/connectors), like Gmail, Slack, GitHub or a Postgres database, with your own permissions.
 
+The same server also lets your client use those connected apps directly and keep shared memory folders, so your work and its context aren't tied to one chat app.
+
 The server is `https://mcp.qbash.com/mcp`. You sign in with your qbash account, so there's no API key to paste. You can create an account in the sign-in window.
 
 ## Install
@@ -68,24 +70,41 @@ Open [chatgpt.com/plugins](https://chatgpt.com/plugins), choose **Add**, then **
 
 Use `https://mcp.qbash.com/mcp` as a remote MCP server over streamable HTTP with OAuth. The [setup guide for each client](https://qbash.com/docs/clients/overview) has screenshots, team plan rules and an access token option for coding tools.
 
-## Try it
+## What you can do with it
 
-Once you're signed in, paste one of these:
+Once you're signed in, paste one of the prompts below into your client.
+
+### Build and run Tasks
+
+For work that repeats, runs without you, covers more records than a chat can, or has to be run by a teammate or another app. The builder asks for any account the Task needs, saves it, and gives you a link to it in qbash. Then run it, put it on a schedule, or start it from a webhook, an API call or an event in a connected app.
 
 - "Build a qbash Task that checks my Gmail every morning for invoices and posts a summary to Slack."
 - "Build a qbash Task that takes a company domain and returns a short brief on it."
 - "Save what we just did as a qbash Task I can run again next week."
 
-The builder asks for any account the Task needs, saves it, and gives you a link to it in qbash. Ask your client to run it, or schedule it.
+More in [the Tasks docs](https://qbash.com/docs/tasks/distribution).
 
-## What the server gives your client
+### Use your connected apps
 
-- **Tasks:** find, read, build, run and change your Tasks, and read their results and logs.
-- **Connected apps:** list the apps you connected in qbash, read and write through them with your permissions, and get a link to connect a new one.
-  Examples: [Gmail](https://qbash.com/connectors/gmail), [Slack](https://qbash.com/connectors/slack), [GitHub](https://qbash.com/connectors/github), [HubSpot](https://qbash.com/connectors/hubspot), [Salesforce](https://qbash.com/connectors/salesforce), [Notion](https://qbash.com/connectors/notion), [Jira](https://qbash.com/connectors/jira) and [Postgres](https://qbash.com/connectors/postgres). See the [full list of integrations](https://qbash.com/connectors).
-- **Memories:** search, read and write shared folders of Markdown notes that every client and Task connected to qbash can use.
+Your client can read from and act in the apps you connected in qbash, with your permissions: apps it has no connector of its own for, a second account of the same app, or an account your team shares. You connect each app in qbash, so there's no key to paste into the chat, and you allow each account the first time it's used.
 
-More on each tool in [the official MCP server docs](https://qbash.com/docs/mcp-servers/official-mcp-server).
+- "Find the open HubSpot deal for Acme and summarise my last three emails with them from my work Gmail."
+- "Which apps do I have connected in qbash?"
+- "Post this summary to #growth in Slack."
+
+Examples: [Gmail](https://qbash.com/connectors/gmail), [Slack](https://qbash.com/connectors/slack), [GitHub](https://qbash.com/connectors/github), [HubSpot](https://qbash.com/connectors/hubspot), [Salesforce](https://qbash.com/connectors/salesforce), [Notion](https://qbash.com/connectors/notion), [Jira](https://qbash.com/connectors/jira) and [Postgres](https://qbash.com/connectors/postgres). See the [full list of integrations](https://qbash.com/connectors).
+
+### Keep shared memories
+
+Memory folders are Markdown documents in qbash that every client, coding agent and Task connected to qbash can read and write, and that you can share with your team. Use them for decisions, research and notes you want to pick up later or in another tool. A folder can also be searchable by meaning, across documents and uploaded files such as PDFs.
+
+- "Save this pricing decision to our Pricing folder so the team can see it."
+- "Search my qbash memories for what we decided about onboarding."
+- "Read our Acme notes before we draft the renewal email."
+
+More in [the memories docs](https://qbash.com/docs/memories/overview).
+
+The full list of tools is in [the official MCP server docs](https://qbash.com/docs/mcp-servers/official-mcp-server).
 
 ## What's in this repository
 
